@@ -1,0 +1,11 @@
+<suite name="selenium">
+
+    <test name="browser">
+        <classes>
+
+            <class name="Tests.LoginTest">
+
+            </class>
+        </classes>
+    </test>
+</suite>
