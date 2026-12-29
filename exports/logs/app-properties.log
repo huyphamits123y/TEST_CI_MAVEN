@@ -1,0 +1,22 @@
+[INFO] 29-12-2026 10:28:15 [main] LogUtils - Bắt đầu AUTOTEST
+[INFO] 29-12-2026 10:28:17 [main] LogUtils - Đây là testcase thành côngLoginFailedWithEmptyUsernameTestcase
+[INFO] 29-12-2026 10:28:18 [main] LogUtils - Bắt đầu AUTOTEST
+[INFO] 29-12-2026 10:28:19 [main] LogUtils - Đây là testcase thành côngLoginFailedWithEmptyPasswordTestcase
+[INFO] 29-12-2026 10:28:20 [main] LogUtils - Bắt đầu AUTOTEST
+[INFO] 29-12-2026 10:28:22 [main] LogUtils - Đây là testcase thành côngLoginFailedWithInvalidCredentialsTestcase
+[INFO] 29-12-2026 10:28:23 [main] LogUtils - Bắt đầu AUTOTEST
+[ERROR] 29-12-2026 10:28:24 [main] LogUtils - Đây là testcase thất bạitestScreenshotFailure
+[INFO] 29-12-2026 10:28:26 [main] LogUtils - Bắt đầu AUTOTEST
+[INFO] 29-12-2026 10:28:28 [main] LogUtils - Đây là testcase thành côngLoginSuccessTestcase
+[INFO] 29-12-2026 10:28:29 [main] LogUtils - Kết thúc AUTOTEST
+[INFO] 29-12-2026 16:11:43 [main] LogUtils - Bắt đầu AUTOTEST
+[INFO] 29-12-2026 16:11:43 [main] LogUtils - Đây là testcase thất bạiLoginFailedWithEmptyUsernameTestcase
+[INFO] 29-12-2026 16:11:43 [main] LogUtils - Bắt đầu AUTOTEST
+[INFO] 29-12-2026 16:11:43 [main] LogUtils - Đây là testcase thất bạiLoginFailedWithEmptyPasswordTestcase
+[INFO] 29-12-2026 16:11:43 [main] LogUtils - Bắt đầu AUTOTEST
+[INFO] 29-12-2026 16:11:43 [main] LogUtils - Đây là testcase thất bạiLoginFailedWithInvalidCredentialsTestcase
+[INFO] 29-12-2026 16:11:43 [main] LogUtils - Bắt đầu AUTOTEST
+[INFO] 29-12-2026 16:11:43 [main] LogUtils - Đây là testcase thất bạitestScreenshotFailure
+[INFO] 29-12-2026 16:11:43 [main] LogUtils - Bắt đầu AUTOTEST
+[INFO] 29-12-2026 16:11:43 [main] LogUtils - Đây là testcase thất bạiLoginSuccessTestcase
+[INFO] 29-12-2026 16:11:43 [main] LogUtils - Kết thúc AUTOTEST

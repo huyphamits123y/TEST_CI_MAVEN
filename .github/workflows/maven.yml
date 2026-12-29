@@ -29,9 +29,22 @@ jobs:
         run: mvn test
 
       - name: Test Report
-        uses: dorny/test-reporter@v1
+        uses: dorny/test-reporter@v2
         if: success() || failure()
         with:
           name: Test Results
-          path: ${{ github.workspace }}/target/surefire-reports/TEST-*.xml
+          path: target/surefire-reports/TEST-*.xml
           reporter: java-junit
+            # 5. Upload Test Artifacts
+      - name: Upload Test Artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: automation-test-results
+          path: |
+            target/surefire-reports/
+            target/extent-report/
+            target/screenshots/
+            exports/logs/
+          if-no-files-found: warn
+          retention-days: 14
