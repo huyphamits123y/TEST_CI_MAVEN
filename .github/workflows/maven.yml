@@ -29,7 +29,7 @@ jobs:
         run: mvn test
 
       - name: Test Report
-        uses: dorny/test-reporter@v1
+        uses: dorny/test-reporter@v2
         if: success() || failure()
         with:
           name: Test Results
@@ -45,6 +45,6 @@ jobs:
             target/surefire-reports/
             target/extent-report/
             target/screenshots/
-            export/logs/app-properties
+            export/logs/
           if-no-files-found: warn
           retention-days: 14
