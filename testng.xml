@@ -1,5 +1,8 @@
 <suite name="selenium">
 
+    <listeners>
+        <listener class-name="Listeners.TestListener"/>
+    </listeners>
     <test name="browser">
         <classes>
 

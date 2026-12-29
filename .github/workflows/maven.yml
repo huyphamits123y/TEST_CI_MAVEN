@@ -35,3 +35,16 @@ jobs:
           name: Test Results
           path: ${{ github.workspace }}/target/surefire-reports/TEST-*.xml
           reporter: java-junit
+            # 5. Upload Test Artifacts
+      - name: Upload Test Artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: automation-test-results
+          path: |
+            target/surefire-reports/
+            target/extent-report/
+            target/screenshots/
+            export/logs/app-properties
+          if-no-files-found: warn
+          retention-days: 14

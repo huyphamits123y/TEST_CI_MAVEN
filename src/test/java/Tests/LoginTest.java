@@ -43,12 +43,18 @@ public class LoginTest {
         BaseTest.waitForPageLoaded();
         Assert.assertTrue(loginPage.isLoginFailedInvalid("invalid_user", "invalid_pass"));
     }
+    @Test (priority = 4)
+    public void testScreenshotFailure() {
 
-    @Test(priority = 4)
+        BaseTest.waitForPageLoaded();
+        Assert.assertTrue(loginPage.isLoginSuccess("standard_user1", "secret_sauce"));
+    }
+    @Test(priority = 5)
     public void LoginSuccessTestcase()  {
         BaseTest.waitForPageLoaded();
         Assert.assertTrue(loginPage.isLoginSuccess("standard_user", "secret_sauce"));
     }
+
     @AfterMethod
     public void takeScreenshot(ITestResult result) {
         SimpleDateFormat dateFormat = new SimpleDateFormat("dd-MM-yyyy HH-mm-ss");
